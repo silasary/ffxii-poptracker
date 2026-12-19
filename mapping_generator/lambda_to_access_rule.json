@@ -128,7 +128,6 @@
         "lambda state, player: state.can_reach_region('Great Crystal', player)": "belias,^$paramina_rift",
         "lambda state, player: state.can_reach_region('Henne Mines', player)": "$henne_mines",
         "lambda state, player: state.can_reach_region('Lhusu Mines', player)": "$aero|bhu_aero",
-        "lambda state, player: state.can_reach_region('Mosphoran Highwaste', player)": "^$tchita_uplands",
         "lambda state, player: state.can_reach_region('Nabreus Deadlands', player)": "^$tchita_uplands",
         "lambda state, player: state.can_reach_region('Nabreus Deadlands', player) and state.can_reach_region('Archades', player)": "^$tchita_uplands,^$archades",
         "lambda state, player: state.can_reach_region('Nalbina Dungeon', player)": "crescent_stone",
@@ -220,7 +219,7 @@
         "lambda state, player: state.has('Viera Rucksack', player) and state.has('Dragon Scale', player) and state.can_reach_region('Balfonheim', player)": "viera_rucksack,dragon_scale,^$tchita_uplands"
     },
     "needed": {
-        "And(Has(Ann's Letter), CanReachRegion(Rabanastre <-> Nalbina Skyferry), CanReachRegion(Rabanastre <-> Bhujerba Skyferry), CanReachRegion(Rabanastre <-> Archades Skyferry), CanReachRegion(Nalbina <-> Archades Skyferry), CanReachRegion(Nalbina <-> Balfonheim Skyferry), CanReachRegion(Bhujerba <-> Balfonheim Skyferry), CanReachRegion(Archades <-> Balfonheim Skyferry))": null,
+        "And(Has(Ann's Letter), CanReachRegion(Rabanastre <-> Nalbina Skyferry), CanReachRegion(Rabanastre <-> Bhujerba Skyferry), CanReachRegion(Rabanastre <-> Archades Skyferry), CanReachRegion(Nalbina <-> Archades Skyferry), CanReachRegion(Nalbina <-> Balfonheim Skyferry), CanReachRegion(Bhujerba <-> Balfonheim Skyferry), CanReachRegion(Archades <-> Balfonheim Skyferry))": "anns_letter,$aeroNoStrahl|rab_aero,$aeroNoStrahl|nal_aero,$aeroNoStrahl|bhu_aero,$aeroNoStrahl|arc_aero,$aeroNoStrahl|bal_aero",
         "And(Has(Dragon Scale), CanReachRegion(Balfonheim))": null,
         "And(Has(Feather of the Flock), CanReachRegion(Clan Hall), CanReachRegion(Rabanastre), CanReachRegion(Jahara), Has(Gift of the Great-chief), CanReachRegion(Balfonheim), CanReachRegion(Dalmasca Estersand), Has(Cactus Flower), CanReachRegion(Eruyt Village), CanReachRegion(Archades), CanReachRegion(Old Archades), Has(Sandalwood Chop), Has(Defeat Vossler))": null,
         "And(Has(Feather of the Flock), Has(Gift of the Great-chief), CanReachRegion(Giza Plains Dry), CanReachRegion(Clan Hall))": null,
